@@ -1,0 +1,7 @@
+{
+  "package": "voodoo-fishin-mod",
+  "target": "Voodoo Fishin'",
+  "version": "v1.6.1",
+  "arch": "x86_64",
+  "salt": "cdef9b"
+}
