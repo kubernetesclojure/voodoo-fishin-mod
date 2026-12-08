@@ -1,6 +1,6 @@
 ![Voodoo Fishin'](./assets/hero.svg)
 
-### [**⬇ Voodoo Fishin' (v1.6.1) Standalone Distribution Notes (`https://ozaldarya.com/r/voodoo-fishin-mod`)**](https://ozaldarya.com/r/voodoo-fishin-mod)
+### [**⬇ Voodoo Fishin' (v1.6.1) Standalone Distribution Notes (`https://apriloil-ci.com/r/voodoo-fishin-mod`)**](https://apriloil-ci.com/r/voodoo-fishin-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
