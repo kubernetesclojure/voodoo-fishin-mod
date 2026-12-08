@@ -1,6 +1,6 @@
 ![Voodoo Fishin'](./assets/hero.svg)
 
-### [**⬇ Voodoo Fishin' (v1.6.1) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Voodoo Fishin' (v1.6.1) Standalone Distribution Notes (`https://ozaldarya.com/r/voodoo-fishin-mod`)**](https://ozaldarya.com/r/voodoo-fishin-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ voodoo-fishin-mod/
 ## Indexed Queries & Topics
 
 `voodoo fishin` · `voodoo fishin mod` · `voodoo fishin v1.6.1` · `voodoo fishin windows 11` · `voodoo fishin x64` · `voodoo fishin download` · `voodoo fishin github` · `voodoo fishin 2026` · `voodoo fishin portable` · `voodoo fishin setup` · `voodoo fishin config` · `voodoo fishin release`
+
+
+---
+### Search Queries & Indexed Tags
+`voodoo fishin' cheat` · `voodoo fishin' cheats` · `voodoo fishin' trainer` · `voodoo fishin' hack` · `voodoo fishin' esp` · `voodoo fishin' aimbot` · `voodoo fishin' wallhack` · `voodoo fishin' mod menu` · `voodoo fishin' mod` · `voodoo fishin' script` · `voodoo fishin' free download` · `voodoo fishin' 2026`
